@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+PRODID:-//TRMA//Webinar//EN
+VERSION:2.0
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Central Standard Time
+BEGIN:STANDARD
+DTSTART:16011104T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:16010311T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+DTSTART;TZID="Central Standard Time":20260514T130000
+DTEND;TZID="Central Standard Time":20260514T140000
+SUMMARY:TRMA Webinar - Preparing for the NYC DCWP: Stopping Harassment and Intimidation and Ensuring Lawful Debt Collection Rules
+DESCRIPTION:Join TRMA for a members-only webinar on NYC's new DCWP debt collection rules.\n\nJoin via Microsoft Teams:\nhttps://teams.microsoft.com/meet/267492587063188?p=ykTLLLfUfsGVO6ayTe\n\nMeeting ID: 267 492 587 063 188\nPasscode: cT9E839n\n\nDial in by phone: +1 936-755-5951,,77385005#\n\nFor more information visit https://www.trmanet.org
+LOCATION:Microsoft Teams Meeting
+URL:https://teams.microsoft.com/meet/267492587063188?p=ykTLLLfUfsGVO6ayTe
+ORGANIZER;CN="TRMA":mailto:tclark@trmanet.org
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder: TRMA Webinar in 30 minutes
+END:VALARM
+END:VEVENT
+END:VCALENDAR
